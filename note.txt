@@ -1,0 +1,209 @@
+PART A
+Question 1: Simple Interest Calculator
+Algorithm (Plain English)
+
+Start
+
+Input Principal
+
+Input Rate
+
+Input Time
+
+Calculate Simple Interest = (Principal × Rate × Time) / 100
+
+Display Simple Interest
+
+Stop
+
+Pseudocode
+START
+INPUT Principal
+INPUT Rate
+INPUT Time
+SI ← (Principal * Rate * Time) / 100
+PRINT SI
+STOP
+
+Flowchart (Text Form)
+
+Start
+↓
+Input P, R, T
+↓
+SI = (P × R × T) / 100
+↓
+Display SI
+↓
+Stop
+
+
+
+
+
+Question 2: Temperature Converter
+Algorithm (Plain English)
+
+Start
+
+Input Celsius
+
+Calculate Fahrenheit = (Celsius × 9/5) + 32
+
+Display Fahrenheit
+
+Stop
+
+Pseudocode
+START
+INPUT Celsius
+Fahrenheit ← (Celsius * 9/5) + 32
+PRINT Fahrenheit
+STOP
+
+Flowchart (Text Form)
+
+Start
+↓
+Input Celsius
+↓
+F = (C × 9/5) + 32
+↓
+Display F
+↓
+Stop
+
+
+
+
+
+Question 3: Area and Perimeter
+Algorithm (Plain English)
+
+Start
+
+Input Length
+
+Input Width
+
+Calculate Area = Length × Width
+
+Calculate Perimeter = 2 × (Length + Width)
+
+Display Area
+
+Display Perimeter
+
+Stop
+
+Pseudocode
+START
+INPUT Length
+INPUT Width
+Area ← Length * Width
+Perimeter ← 2 * (Length + Width)
+PRINT Area
+PRINT Perimeter
+STOP
+
+Flowchart (Text Form)
+
+Start
+↓
+Input L, W
+↓
+Area = L × W
+↓
+Perimeter = 2(L + W)
+↓
+Display Area & Perimeter
+↓
+Stop
+
+
+
+
+
+PART B
+Question 4: Even or Odd
+Algorithm (Plain English)
+
+Start
+
+Input Number
+
+If Number mod 2 = 0
+
+Display “Even”
+
+Else display “Odd”
+
+Stop
+
+Pseudocode
+START
+INPUT Number
+IF Number MOD 2 = 0 THEN
+    PRINT "Even"
+ELSE
+    PRINT "Odd"
+END IF
+STOP
+
+Flowchart (Text Form)
+
+Start
+↓
+Input Number
+↓
+Is Number mod 2 = 0?
+↙ ↘
+Yes No
+↓ ↓
+Print Even Print Odd
+↓
+Stop
+
+
+
+
+
+
+Question 5: Pass or Fail
+Algorithm (Plain English)
+
+Start
+
+Input Mark
+
+If Mark ≥ 50
+
+Display “Pass”
+
+Else display “Fail”
+
+Stop
+
+Pseudocode
+START
+INPUT Mark
+IF Mark >= 50 THEN
+    PRINT "Pass"
+ELSE
+    PRINT "Fail"
+END IF
+STOP
+
+Flowchart (Text Form)
+
+Start
+↓
+Input Mark
+↓
+Is Mark ≥ 50?
+↙ ↘
+Yes No
+↓ ↓
+Print Pass Print Fail
+↓
+Stop

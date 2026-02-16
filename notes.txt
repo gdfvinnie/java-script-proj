@@ -1,0 +1,234 @@
+What Programming Is
+
+COMPUTERS
+
+* Computers are powerful but simple machines.
+* They follow **precise instructions**.
+* They are fast but “dumb”—they only do exactly what they’re told.
+
+PROGRAMMING
+
+* Programming is writing a **program**, a set of exact instructions for a computer.
+* It can be frustrating because computers are strict and literal.
+* But it’s rewarding because:
+
+  * It automates complex tasks.
+  * It enables creative problem-solving.
+  * It builds logical thinking skills.
+
+Programming is described as **building a structure of thought**—but one that can become complex if not carefully designed.
+
+
+Why Programming Languages Matter
+
+Early computers were programmed in raw binary (1s and 0s), which was:
+
+* Hard to read
+* Hard to write
+* Easy to mess up
+
+Programming languages were invented to:
+
+* Make instructions readable
+* Hide unnecessary low-level details
+* Provide helpful tools (like loops and functions)
+
+The same task (adding numbers 1–10) can be written:
+
+1. In raw binary (very unreadable)
+2. In low-level step instructions
+3. In clear JavaScript
+4. In even shorter, more abstract code
+
+Good languages let us express ideas clearly and hide complexity.
+
+
+
+ What Is JavaScript?
+
+* Created in 1995 for web browsers.
+* Built into all modern browsers.
+* Enables interactive web applications.
+* Standardized under the name **ECMAScript**.
+* Used outside browsers too (e.g., servers with Node.js).
+
+ Important Characteristics:
+
+* Flexible and forgiving (sometimes too forgiving).
+* Continually evolving.
+* Backward compatible (new versions don’t break old code).
+
+Learning Programming
+
+To learn well:
+
+* Read code carefully.
+* Write your own code.
+* Practice exercises.
+* Expect frustration — it’s normal.
+* Take breaks when stuck.
+
+Programming skill develops through experience, not memorizing rules.
+
+Chapter 1: Values, Types, and Operators
+
+This chapter introduces the **basic building blocks of JavaScript**.
+
+Data and Bits
+
+* Everything in a computer is stored as **bits (0s and 1s)**.
+* Bits are grouped into meaningful chunks called **values**.
+* Each value has a **type**.
+
+NUMBERS
+
+JAVA SCRIPT NUMBERS:
+
+* Use 64 bits.
+* Can represent very large values (~9 quadrillion precisely).
+* Support decimals and scientific notation.
+
+ARITHMETIC OPERATORS:
+
+* `+` addition
+* `-` subtraction
+* `*` multiplication
+* `/` division
+* `%` remainder (modulo)
+
+SPECIAL NUMBERS:
+
+* `Infinity`
+* `-Infinity`
+* `NaN` (Not a Number)
+
+Decimal math is sometimes imprecise due to limited bit storage.
+
+STRINGS (Text)
+
+Strings represent text and are written using:
+
+* `"double quotes"`
+* `'single quotes'`
+* `` `backticks` `` (template literals)
+
+FEATURES:
+
+* Escape characters using `\`
+* `\n` for newline
+* `\"` for quotes inside strings
+* `+` joins strings (concatenation)
+* Template literals allow embedded expressions:
+
+  ```js
+  `Half of 100 is ${100 / 2}`
+  ```
+
+Strings are stored using the **Unicode standard**.
+
+UNARY OPERATORS
+
+Operators that act on one value:
+
+* `typeof` → returns the type of a value
+* `-` → negates a number
+* `!` → logical NOT
+
+BOOLEANS VALUES
+
+Booleans have only two values:
+
+* `true`
+* `false`
+
+COMPARISON OPERATORS
+
+Used to compare values:
+
+* `>` greater than
+* `<` less than
+* `>=`, `<=`
+* `==` equal
+* `!=` not equal
+* `===` strictly equal
+* `!==` strictly not equal
+
+`NaN` is not equal to anything — even itself.
+
+LOGICAL OPERATORS
+
+Used to combine Boolean logic:
+
+* `&&` → AND
+* `||` → OR
+* `!` → NOT
+* `?:` → Conditional (ternary) operator
+
+Example:
+
+```js
+true ? 1 : 2
+```
+
+Empty Values
+
+Two special “no value” types:
+
+* `null`
+* `undefined`
+
+They represent absence of meaningful value.
+
+ Automatic Type Conversion (Type Coercion)
+
+JavaScript automatically converts types when needed.
+
+Examples:
+
+* `"5" - 1` → 4
+* `"5" + 1` → "51"
+* `false == 0` → true
+
+This can cause confusion.
+
+Best Practice:
+
+Use:
+
+* `===` and `!==`
+  instead of:
+* `==` and `!=`
+
+to avoid unwanted type conversion.
+
+Short-Circuiting
+
+Logical operators sometimes skip evaluation:
+
+* `true || something` → skips `something`
+* `false && something` → skips `something`
+
+Useful for default values:
+
+```js
+value || "default"
+value ?? "default"
+```
+
+`??` only replaces `null` or `undefined`, not other false values like 0.
+
+Key Takeaways
+
+1. Programming is giving precise instructions to computers.
+2. Programming languages help hide complexity.
+3. JavaScript is flexible and widely used.
+4. Everything in JavaScript is built from simple values:
+
+   * Numbers
+   * Strings
+   * Booleans
+   * null / undefined
+   
+5. Operators transform and combine values.
+6. Type coercion can cause unexpected behavior.
+7. Writing clear, understandable programs is the real skill.

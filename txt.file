@@ -1,0 +1,266 @@
+Section A
+
+1. What is a computer? (Input–Process–Output Model)
+
+A computer is an electronic device that accepts data (input), processes it according to instructions, and produces information (output).
+
+Using the Input–Process–Output (IPO) model:
+	•	Input: Data entered into the computer (keyboard typing, mouse clicks, touch screen).
+	•	Process: The computer processes the data using instructions (calculations, sorting, comparing).
+	•	Output: The processed result is displayed (monitor screen, printer, speaker).
+
+Example:
+When you calculate 5 + 3:
+	•	Input: 5 + 3
+	•	Process: Computer performs addition
+	•	Output: 8
+
+2. Why a computer is not only a laptop or desktop
+
+Many people think only laptops and desktops are computers. This is incorrect because a computer is any device that processes data.
+
+Examples:
+	1.	Smartphone – Processes calls, apps, and internet browsing.
+	2.	ATM machine – Processes banking transactions.
+	3.	Microwave oven – Uses programmed instructions to heat food.
+	4.	Smart TV – Streams videos and runs applications.
+
+These devices accept input, process data, and produce output — therefore they are computers.
+
+3. Is a smartphone a computer?
+
+Yes, a smartphone is a computer.
+	•	Input devices: Touchscreen, microphone, camera, buttons.
+	•	Output devices: Screen display, speakers, vibration.
+	•	Processing unit: CPU (mobile processor).
+	•	Storage: Internal storage (ROM), RAM, memory card.
+
+Since it performs input, processing, storage, and output, it is a computer.
+
+Section B
+
+4. What is a computer system?
+
+A computer system is a complete working combination of hardware, software, data, and users.
+
+Components:
+	1.	Hardware – Physical parts (keyboard, monitor, CPU).
+	2.	Software – Programs (Windows, Microsoft Word).
+	3.	Data – Information processed (documents, numbers).
+	4.	Users – People operating the system.
+
+Example: A student typing an assignment in Microsoft Word on a laptop.
+
+5. Role of the CPU
+
+The CPU (Central Processing Unit):
+	•	Executes instructions
+	•	Performs calculations
+	•	Controls other components
+
+It is called the “brain” because it controls all operations, just like the human brain controls the body.
+
+6. Difference Between RAM and Storage
+
+RAM	Storage
+Temporary memory	Permanent memory
+Loses data when power is off	Keeps data after shutdown
+Fast access	Slower than RAM
+
+Real-life analogy:
+	•	RAM = Your working desk (temporary workspace).
+	•	Storage = Your bookshelf (permanent storage).
+
+7. What would happen if:
+
+a. Hardware but no software?
+
+The computer would not function. Hardware needs instructions to operate.
+
+b. Software but no hardware?
+
+Software cannot run. It needs physical components to operate.
+
+Both are necessary.
+
+Section C: Software and Programs
+
+8. Define software
+
+Software is a set of instructions that tells the computer what to do.
+
+It is essential because without software, hardware cannot perform tasks.
+
+9. What is a program?
+
+A program is a set of step-by-step instructions given to a computer to perform a task.
+
+Simple Program in Plain English (Make Tea)
+	1.	Boil water.
+	2.	Put tea bag in cup.
+	3.	Pour hot water into cup.
+	4.	Wait 3–5 minutes.
+	5.	Add sugar/milk if desired.
+	6.	Stir and serve.
+
+10. “Fast but stupid”
+
+Computers are fast because they process data quickly.
+They are “stupid” because they cannot think — they only follow exact instructions.
+
+If instructions are wrong, the output will also be wrong.
+
+Section D: Programming and Languages
+
+11. What is programming?
+
+Programming is writing instructions for a computer to follow.
+
+Using a computer = operating applications.
+Programming = creating those applications.
+
+12. Early computers programming
+
+Early computers were programmed using switches and binary code (0s and 1s).
+
+This was inefficient because:
+	•	Very difficult
+	•	Time-consuming
+	•	Error-prone
+
+13. Machine Language
+
+Machine language is binary code (0 and 1) understood directly by the computer.
+
+It is difficult because:
+	•	Hard to read
+	•	Easy to make mistakes
+	•	Not user-friendly
+
+14. Assembly Language
+
+Assembly language uses symbols (ADD, SUB, MOV) instead of binary.
+
+Improvement:
+	•	Easier than binary
+	•	More readable
+	•	Still hardware dependent
+
+Section E
+
+16. High-Level Programming Languages
+
+High-level languages (Python, Java, C++) use English-like words.
+
+They were developed to:
+	•	Make programming easier
+	•	Reduce errors
+	•	Increase productivity
+
+17. Comparison
+
+Feature	Machine	Assembly	High-Level
+Readability	Very Low	Low	High
+Ease of Use	Very Difficult	Difficult	Easy
+Hardware Dependence	High	High	Low
+
+19. What is a Compiler?
+
+A compiler translates the entire program into machine code at once before execution.
+
+Analogy: Like translating a full book before printing it.
+
+20. What is an Interpreter?
+
+An interpreter translates and executes code line by line.
+
+Difference:
+	•	Compiler → translates whole program first.
+	•	Interpreter → translates step by step.
+
+21. JavaScript as an interpreted language
+
+JavaScript runs line by line in the browser.
+The browser interprets and executes it immediately.
+
+Section F
+
+22. Evolution of Programming Languages
+	•	Machine Language (binary)
+	•	Assembly Language
+	•	High-Level Languages (C, Java)
+	•	Modern Languages (Python, JavaScript, AI languages)
+
+Languages became easier, faster, and more powerful.
+
+23. Why languages evolve
+	1.	To make programming easier.
+	2.	To support new technologies (AI, web, mobile apps).
+
+Section G
+
+24. What is Engineering?
+
+Engineering is applying scientific principles to solve problems systematically.
+
+It differs from trial-and-error because:
+	•	It uses planning
+	•	It follows structured methods
+
+25. Software Engineering
+
+Software engineering is applying engineering principles to software development.
+
+Important for large systems because:
+	•	Reduces errors
+	•	Ensures reliability
+	•	Manages complexity
+
+Difference:
+
+Software Development:
+	•	Writing code to build software.
+
+Software Engineering:
+	•	Planning, designing, testing, maintaining large systems.
+
+Example:
+	•	Small calculator app → development.
+	•	Banking system → software engineering.
+
+Section H
+
+26. World without software
+	•	No smartphones
+	•	No ATMs
+	•	No online banking
+	•	No social media
+	•	No modern hospitals systems
+
+Life would be slower and less automated.
+
+27. Every device becoming a computer?
+
+I agree.
+
+Cars, fridges, watches now process data and run software. They perform computing tasks.
+
+28. Who is responsible when software fails?
+
+The programmer or development team is responsible.
+
+Computers only follow instructions.
+If instructions are wrong, failure occurs.
+
+Section I
+
+29. Example: Smartphone
+	•	Inputs: Touchscreen, microphone
+	•	Processing: CPU processes app instructions
+	•	Outputs: Screen display, sound
+	•	Software: Android/iOS, apps
+
+30. Three Daily Software Applications
+	1.	WhatsApp – Solves communication problems.
+	2.	Google Chrome – Provides internet access.
+	3.	Microsoft Word – Helps create documents.
